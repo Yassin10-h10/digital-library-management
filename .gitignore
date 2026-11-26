@@ -1,0 +1,11 @@
+# Local database configuration
+/config/
+
+# User uploaded images (keep empty directory in Git)
+/pages/uploads/*
+!/pages/uploads/.gitkeep
+
+# Local secrets
+.env
+.env.*
+!.env.example
